@@ -1,0 +1,52 @@
+.drawer{
+  position: absolute;
+  width: 420px;
+  right: 0;
+  height: 100%;
+  background: #FFFFFF;
+  box-shadow: -10px 4px 24px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+
+  .items{
+    overflow-y: auto;
+    margin-bottom: 40px;
+  }
+
+
+  h2{
+    margin: 0;
+  }
+}
+.cartTotalBlock{
+  ul{
+    margin-bottom: 40px !important;
+    li{
+      display: flex;
+      align-items: flex-end;
+      margin-bottom: 20px;
+
+      div{
+        flex: 1;
+        height: 1px;
+        border-bottom: 1px dashed #DFDFDF;
+        position: relative;
+        top: -4px;
+        margin: 0 7px;
+      }
+    }
+  }
+  .greenBtn{
+    position: relative;
+    &:hover{
+      img{
+        transform: translateX(10px);
+      }
+    }
+    img {
+      position: absolute;
+      right: 30px;
+      top: 20px;
+      transition: transform 0.2s ease-in-out;
+    }
+  }
+}
